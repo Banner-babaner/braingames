@@ -31,7 +31,7 @@ def index_chunks(doc_id: str, chunks: list[str], owner_id: str = "demo-user"):
     return len(chunks)
 
 def search(question: str, doc_id: str = None, owner_id: str = None,
-           n_results: int = 3) -> list[str]:
+           n_results: int = 10) -> list[str]:
     q_emb = _embed(question)
 
     conditions = []
